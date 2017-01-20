@@ -6,18 +6,18 @@ Juiser is released to the Central Repository according to the [Central Repositor
 
 This summary is for those that have already run a release at least once before.  If you haven't, read and follow the **Release Process** documentation below.
 
-    ```bash
-    git checkout <release-branch>
-    # ensure git status reports no changes:
-    git status
-    # assuming no reported changes:
-    mvn clean
-    mvn release:clean
-    # assuming no build errors:
-    mvn release:prepare
-    # assuming no errors/warnings:
-    mvn release:perform
-    ```
+```bash
+git checkout <release-branch>
+# ensure git status reports no changes:
+git status
+# assuming no reported changes:
+mvn clean
+mvn release:clean
+# assuming no build errors:
+mvn release:prepare
+# assuming no errors/warnings:
+mvn release:perform
+```
 
 ## Release Process
 
