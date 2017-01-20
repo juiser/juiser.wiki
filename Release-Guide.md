@@ -67,11 +67,13 @@ mvn release:perform
 ```
 where `YOUR_GPG_KEY_NAME` is the key name you gave the key when you created it and `YOUR_GPG_PASSPHRASE` is the passphrase you used when you created the key.
 
-    NOTE: adding these lines is a security risk if your `$HOME/.m2/settings.xml` file is readable by anyone other than you! Ensure you've protected that file, e.g.
+NOTE: adding these lines is a security risk if your `$HOME/.m2/settings.xml` file is readable by anyone other than you! Ensure you've protected that file, e.g.
+
 ```bash
 chmod go-rwx $HOME/.m2/settings.xml
 ```
-    Again, the `gpg.executable` name of `gpg2` assumes you used `brew install gpg2`.
+
+Again, the `gpg.executable` name of `gpg2` assumes you used `brew install gpg2`.
 
 ### Pre Release
 
